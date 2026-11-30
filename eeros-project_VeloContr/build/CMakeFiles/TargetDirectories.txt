@@ -1,0 +1,3 @@
+/workspaces/eeros-project_VeloContr/build/CMakeFiles/template_project.dir
+/workspaces/eeros-project_VeloContr/build/CMakeFiles/edit_cache.dir
+/workspaces/eeros-project_VeloContr/build/CMakeFiles/rebuild_cache.dir

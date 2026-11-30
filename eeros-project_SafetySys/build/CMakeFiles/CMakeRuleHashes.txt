@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+2b564a62505ce7dc730c0b2bede2f0ff copyHalConfig

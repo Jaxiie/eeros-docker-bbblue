@@ -1,0 +1,3 @@
+/workspaces/eeros-project_Kinematics/build/CMakeFiles/template_project.dir
+/workspaces/eeros-project_Kinematics/build/CMakeFiles/edit_cache.dir
+/workspaces/eeros-project_Kinematics/build/CMakeFiles/rebuild_cache.dir

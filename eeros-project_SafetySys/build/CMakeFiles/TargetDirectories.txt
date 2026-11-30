@@ -1,0 +1,3 @@
+/workspaces/eeros-project_SafetySys/build/CMakeFiles/template_project.dir
+/workspaces/eeros-project_SafetySys/build/CMakeFiles/edit_cache.dir
+/workspaces/eeros-project_SafetySys/build/CMakeFiles/rebuild_cache.dir
